@@ -11,4 +11,8 @@ Tým:
 - Marek Abaffy, učo 422572 - backend
 - Marek Urban, učo 422252 - backend
 
-Přesné rozdělení rolí provedeme po konzultaci s vedoucím projektu
+Logika aplikace je plně funkční.
+
+Gui aplikace bylo vytvořeno pomocí standardní knihovny jazyka java Swing. Většina prvků rozhraní včetně vyhledávání a zobrazování výsledků je funkční. Vyhledávání zatím není spouštěné ve vlastním vlákně a není funkční instantní vyhledávání.
+
+Aktuální vývojová verze aplikace se nachází v develop branchi. 
