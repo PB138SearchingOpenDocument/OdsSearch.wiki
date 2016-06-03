@@ -12,11 +12,3 @@ Tým:
 - Marek Urban, učo 422252 - backend
 
 Zatím proběhli tři schůzky na kterých proběhlo seznámení s problémem po konzultaci s vedoucím projektu, rozdělení rolí a řešili jsme zatím dosažený pokrok ve vývoji aplikace.
-
-Logika aplikace je plně funkční.
-
-Na implementáciu aplikačného backendu, bola využitá knižnica [simple-odf](http://incubator.apache.org/odftoolkit/simple/) od Apache.
-
-Gui aplikace bylo vytvořeno pomocí standardní knihovny jazyka java Swing. Většina prvků rozhraní včetně vyhledávání a zobrazování výsledků je funkční. Vyhledávání zatím není spouštěné ve vlastním vlákně a není funkční instantní vyhledávání.
-
-Aktuální vývojová verze aplikace se nachází v develop branchi. 
