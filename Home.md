@@ -10,5 +10,3 @@ Tým:
 - Tomáš Ševců, učo 422519 - GUI
 - Marek Abaffy, učo 422572 - backend
 - Marek Urban, učo 422252 - backend
-
-Zatím proběhli tři schůzky na kterých proběhlo seznámení s problémem po konzultaci s vedoucím projektu, rozdělení rolí a řešili jsme zatím dosažený pokrok ve vývoji aplikace.
