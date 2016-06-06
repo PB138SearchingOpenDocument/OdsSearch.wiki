@@ -10,3 +10,5 @@ Tým:
 - Tomáš Ševců, učo 422519 - GUI
 - Marek Abaffy, učo 422572 - backend
 - Marek Urban, učo 422252 - backend
+
+Popis projektu a dokumentace: http://pb138searchingopendocument.github.io/OdsSearch/
